@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "Laravel IPTV Cms"
+authors:
+  - given-names: Felipe Mateus 
+    family-names: Rocha Martins
+    orcid: "https://orcid.org/0009-0008-1646-3030"
